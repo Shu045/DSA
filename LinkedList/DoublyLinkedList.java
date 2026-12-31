@@ -48,11 +48,36 @@ class DoublyLinkedList{
     System.out.print("NULL\n");
   }
 
+  void insertAtStart(int data){
+    Node newNode = new Node(data);
+
+    if (head == null){
+      head = newNode;
+      return;
+    }
+
+    if (head.next != null){
+
+    }
+
+    newNode.next = head;
+    head = newNode;
+
+  }
+
 
   public static void main(String[] args){
    DoublyLinkedList ll = new DoublyLinkedList();
 
-   ll.traverseEndToStart();
+   System.out.println("\nBefore");
+    ll.traverseStartToEnd();
+
+    ll.insertAtStart(30);
+    ll.insertAtStart(20);
+    ll.insertAtStart(10);
+
+    System.out.println("\nAfter");
+    ll.traverseEndToStart();
 
   }
 
